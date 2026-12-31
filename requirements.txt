@@ -1,0 +1,8 @@
+flask
+numpy
+opencv-python
+scikit-image
+cryptography
+python-dotenv
+pytest
+matplotlib
